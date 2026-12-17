@@ -1,0 +1,64 @@
+/*Body Styling*/
+body{
+    font-family: 'Times New Roman', serif;
+    margin: 2px 19px;
+    background: rgb(249, 247, 249);
+}
+/*heading*/
+h2{
+    text-align: center;
+}
+
+
+/*Main Container*/
+.container{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 18px;
+    flex-wrap: wrap;
+    border: 2px solid black;
+    padding: 8px 10px;
+    min-height: 260px;
+    box-sizing: border-box;
+}
+/*Student Card*/
+.card{
+    background: rgb(230, 193, 247);
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgb(37, 6, 178);
+    width:280px;
+    height: 205px;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+/*Student avatar*/
+.avatar{
+    width: 80px;
+    height: 80px;
+    background: #ef0bba;
+    color: #efff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 20px;
+    font-weight: bold;
+    margin: 0 auto 10px;
+    
+}
+/*student name*/
+.name{
+    font-weight: bold;
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+/*student deatls*/
+.details{
+    font-size: 14px;
+    color: #555;
+    margin: 5px 0; 
+}

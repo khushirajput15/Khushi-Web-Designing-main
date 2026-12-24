@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.form {
+    width: 400px;
+    margin: 50px auto;
+    border: 2px solid #468fde;
+    background-color: white;
+    border-radius: 10%;
+    overflow: hidden;
+}
+
+.title{
+    background-color: #468fde;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+    border-radius: 0%;
+}
+
+.content {
+    padding: 10px 20px;
+}
+
+.content> label, .label-text {
+    display: inline-block;
+    width: 130px;
+    font-weight: bold;
+}
+
+.radio{
+    display: inline-block;
+}
+
+
+.button {
+    text-align: center;
+    padding: 15px;
+}
+
+input[type="submit"], input[type="reset"] {
+    padding: 8px 18px;
+    background-color:#468fde;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
